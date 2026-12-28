@@ -1,5 +1,5 @@
 {
-  "client_id": "https://raw.githubusercontent.com/woobeeai/loops-cimd/main/client.json",
+  "client_id": "https://woobeeai.github.io/loops-cimd/client.json",
   "client_name": "Loops Audit Probe",
   "redirect_uris": [
     "http://localhost:8765/callback"
