@@ -1,8 +1,15 @@
 {
-  "client_id": "https://raw.githubusercontent.com/woobeeai/loops-cimd/main/client.json",
+  "client_id": "https://cdn.jsdelivr.net/gh/woobeeai/loops-cimd@main/client.json",
   "client_name": "Loops Audit Probe",
-  "redirect_uris": ["http://localhost:8765/callback"],
-  "grant_types": ["authorization_code", "refresh_token"],
-  "response_types": ["code"],
+  "redirect_uris": [
+    "http://localhost:8765/callback"
+  ],
+  "grant_types": [
+    "authorization_code",
+    "refresh_token"
+  ],
+  "response_types": [
+    "code"
+  ],
   "token_endpoint_auth_method": "none"
 }
