@@ -1,15 +1,3 @@
 {
-  "client_id": "https://woobeeai.github.io/loops-cimd/client.json",
-  "client_name": "Loops Audit Probe",
-  "redirect_uris": [
-    "http://localhost:8765/callback"
-  ],
-  "grant_types": [
-    "authorization_code",
-    "refresh_token"
-  ],
-  "response_types": [
-    "code"
-  ],
-  "token_endpoint_auth_method": "none"
+  "note": "client metadata removed after authorized Loops security testing (HYP-01 lane closed). No credentials ever lived here."
 }
